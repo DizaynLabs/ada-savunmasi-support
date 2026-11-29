@@ -74,3 +74,4 @@ footer a { color: var(--muted) }
 
 [data-l] { display: none }
 html[lang="tr"] [data-l="tr"], html[lang="en"] [data-l="en"] { display: revert }
+@media (max-width: 480px) { .bt { display: none } .links { gap: 14px } }
